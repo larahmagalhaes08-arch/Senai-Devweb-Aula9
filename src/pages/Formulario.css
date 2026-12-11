@@ -1,0 +1,21 @@
+.pagina-formulario {
+  max-width: 540px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 14px;
+  border: 1px solid #e9d5ff;
+  border-top: 5px solid #7e22ce;
+  box-shadow: 0 12px 28px rgba(91, 33, 182, 0.13);
+}
+
+.pagina-formulario h1 {
+  margin-bottom: 22px;
+  color: #5b21b6;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.botoes-formulario {
+  display: flex;
+  margin-top: 22px;
+}

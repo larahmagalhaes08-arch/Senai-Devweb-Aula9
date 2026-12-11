@@ -1,0 +1,71 @@
+.menu-lateral {
+  width: 245px;
+  min-height: calc(100vh - 70px);
+  background-color: #ffffff;
+  border-right: 1px solid #e9d5ff;
+  box-shadow: 6px 0 22px rgba(88, 28, 135, 0.1);
+  padding: 26px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-lateral h2 {
+  color: #5b21b6;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #f3e8ff;
+}
+
+.menu-lateral ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+}
+
+.menu-lateral li {
+  margin-bottom: 14px;
+}
+
+.menu-lateral a {
+  text-decoration: none;
+  color: #3b285c;
+  font-size: 16px;
+  font-weight: 600;
+  display: block;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border-left: 4px solid transparent;
+  transition: all 0.22s ease;
+}
+
+.menu-lateral a:hover {
+  background: linear-gradient(90deg, #f3e8ff 0%, #faf5ff 100%);
+  color: #5b21b6;
+  border-left: 4px solid #7e22ce;
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px rgba(109, 40, 217, 0.14);
+}
+
+.menu-lateral button {
+  width: 100%;
+  padding: 11px;
+  margin-top: 24px;
+  background: linear-gradient(90deg, #6d28d9 0%, #7e22ce 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 6px 16px rgba(109, 40, 217, 0.28);
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+
+.menu-lateral button:hover {
+  background: linear-gradient(90deg, #5b21b6 0%, #6b21a8 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(91, 33, 182, 0.36);
+}
